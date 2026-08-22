@@ -5,28 +5,32 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
 
 ```ts
-interface UserResponseDTO {
-  user_id: number;
-  first_name: string;
-  last_name: string;
+interface IApiUser {
+  guid: string;
   created_at: string;
+  updated_at: string | null;
 }
 
-// Tipo que tu app realmente usa
-interface User {
-  id: number;
-  firstName: string;
-  lastName: string;
-  createdAt: Date;
+interface IUser {
+  guid: string;
+  createdAt: string;
+  updatedAt: string | null;
 }
 
 class UserAdapter {
-  static toDomain(dto: UserDTO): User { ... }
-  static toDTO(user: User): UserDTO { ... }
-}
+  public static toDomain(dto: IApiUser): IUser {
+    return {
+      guid: dto.guid,
+      createdAt: dto.created_at,
+      updatedAt: dto.updated_at,
+    };
+  }
 
-// uso
-const user = UserAdapter.toDomain(response.data);
+  public static toDTO(model: IUser): IApiUser { ... }
+
+  public static toForm(dto: IApiUser): IUser { ... }
+}
 ```
 
-Inspiration taken from: https://refactoring.guru/design-patterns/adapter
+**References**
+  https://refactoring.guru/design-patterns/adapter
