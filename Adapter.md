@@ -26,7 +26,7 @@ class UserAdapter {
 }
 ```
 
+&nbsp;
 
 **References**
-
 https://refactoring.guru/design-patterns/adapter
