@@ -18,13 +18,7 @@ interface IUser {
 }
 
 class UserAdapter {
-  public static toDomain(dto: IApiUser): IUser {
-    return {
-      guid: dto.guid,
-      createdAt: dto.created_at,
-      updatedAt: dto.updated_at,
-    };
-  }
+  public static toDomain(dto: IApiUser): IUser { ... }
 
   public static toDTO(model: IUser): IApiUser { ... }
 
