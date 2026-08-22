@@ -1,4 +1,4 @@
-* [Inicio](Home)
+* [Home](Welcome to My Wiki)
 * Instalación
   * [Requisitos](Requisitos)
   * [Paso a paso](Instalacion-PasoAPaso)
