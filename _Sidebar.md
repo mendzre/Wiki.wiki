@@ -1,3 +1,3 @@
 * [Home](Home)
 * Design Patterns
-  * [Adapter - Structural Pattern](Adapter)
+  * [Adapter - Structural Pattern](Adapter-Pattern)
