@@ -1,3 +1,3 @@
-* [Home](Welcome-to-My-Wiki)
+* [Home](Home)
 * Design Patterns
   * [Adapter - Structural Pattern](Adapter)
