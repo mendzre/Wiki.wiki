@@ -9,7 +9,7 @@ import React from "react";
 import { Navigate, Outlet } from "react-router-dom";
 import { useAuth } from "../hooks";
 
-const AuthGuard: React.FC = () => {
+const AuthGuard = () => {
   const { isAuthenticated } = useAuth();
 
   if (!isAuthenticated) {
